@@ -26381,3 +26381,7 @@
 [2026-12-05T19:15:17.370Z] [conta5] Nenhum vídeo restante para postar.
 [2026-12-05T19:15:17.760Z] [conta5] Métricas não atualizaram: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.
 [2026-12-05T19:15:17.826Z] [conta5] Aviso "[conta5] Acabaram os vídeos" já está aberto.
+[2026-12-05T19:20:24.245Z] [conta3] Postando video_215 (lote 18, post 11/12)
+[2026-12-05T19:20:24.332Z] [conta3] FALHOU video_215: {"message":"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.","code":190,"type":"OAuthException","error_subcode":460,"fbtrace_id":"AFtZaOVj4FJP4OHkbyWSl78"}
+[2026-12-05T19:20:24.357Z] [conta3] Métricas não atualizaram: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.
+[2026-12-05T19:20:24.630Z] [conta3] Aviso "[conta3] Falha ao postar" já está aberto.
