@@ -28379,3 +28379,6 @@
 [2026-12-09T11:05:15.962Z] [conta4] Nenhum vídeo restante para postar.
 [2026-12-09T11:05:16.393Z] [conta4] Aviso "[conta4] Acabaram os vídeos" já está aberto.
 [2026-12-09T11:05:16.457Z] [conta4] Métricas não atualizaram: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.
+[2026-12-09T11:15:20.534Z] [conta5] Nenhum vídeo restante para postar.
+[2026-12-09T11:15:20.902Z] [conta5] Métricas não atualizaram: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.
+[2026-12-09T11:15:21.204Z] [conta5] Aviso "[conta5] Acabaram os vídeos" já está aberto.
